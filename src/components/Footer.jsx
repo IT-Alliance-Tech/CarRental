@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <>
-      <footer>
+           <footer>
         <div className="container">
           <div className="footer-content">
             <ul className="footer-content__1">
