@@ -3,7 +3,7 @@ function Footer() {
     <>
            <footer>
         <div className="container">
-          <div className="footer-content">
+                    <div className="footer-content">
             <ul className="footer-content__1">
               <li>
                 <span>CAR</span> Rental
