@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import Logo from "../images/logo/logo.png";
 import { useState } from "react";
 
 function Navbar() {
@@ -56,7 +55,8 @@ function Navbar() {
         <div className="navbar">
           <div className="navbar__img">
             <Link to="/" onClick={() => window.scrollTo(0, 0)}>
-              <img src={Logo} alt="logo-img" />
+              {/* ✅ replaced with text logo */}
+              <h2 className="logo-text">Car Rental</h2>
             </Link>
           </div>
           <ul className="navbar__links">
@@ -66,31 +66,26 @@ function Navbar() {
               </Link>
             </li>
             <li>
-              {" "}
               <Link className="about-link" to="/about">
                 About
               </Link>
             </li>
             <li>
-              {" "}
               <Link className="models-link" to="/models">
                 Vehicle Models
               </Link>
             </li>
             <li>
-              {" "}
               <Link className="testi-link" to="/testimonials">
                 Testimonials
               </Link>
             </li>
             <li>
-              {" "}
               <Link className="team-link" to="/team">
                 Our Team
               </Link>
             </li>
             <li>
-              {" "}
               <Link className="contact-link" to="/contact">
                 Contact
               </Link>
