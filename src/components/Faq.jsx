@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-    function Faq() {
+function Faq() {
   const [activeQ, setActiveQ] = useState("q1");
 
   const openQ = (id) => {
